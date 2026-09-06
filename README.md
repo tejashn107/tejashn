@@ -1,4 +1,4 @@
-# tejashn# 💫 About Me:
+# Tejashn# 💫 About Me:
 I am a software Engineering<br>I am looking to collaborate on<br>I am currently learning <br>My Department is CSE
 
 
